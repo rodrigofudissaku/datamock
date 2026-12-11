@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OrderCreated",
+  "type": "object",
+  "required": ["eventId", "eventType", "occurredAt", "order_id", "customer", "items", "total"],
+  "properties": {
+    "eventId": { "type": "string", "format": "uuid" },
+    "eventType": { "const": "order.created" },
+    "occurredAt": { "type": "string", "format": "date-time" },
+    "order_id": { "type": "string", "format": "uuid" },
+    "status": { "type": "string" },
+    "total": { "type": "number" },
+    "currency": { "type": "string" },
+    "customer": {
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email" },
+        "tier": { "type": "string" }
+      }
+    },
+    "order_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": { "type": "string", "format": "uuid" },
+          "quantity": { "type": "integer" },
+          "unit_price": { "type": "number" }
+        }
+      }
+    }
+  }
+}

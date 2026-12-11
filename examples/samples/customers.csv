@@ -1,0 +1,13 @@
+id,email,first_name,last_name,tier,country_code,created_at,updated_at
+1,ana.souza@example.com,Ana,Souza,free,BR,2024-02-11T09:15:00Z,
+2,ben.okafor@example.com,Ben,Okafor,plus,NG,2024-03-02T18:40:00Z,2024-06-01T10:00:00Z
+3,chloe.martin@example.com,Chloe,Martin,free,FR,2024-03-19T07:05:00Z,
+4,dev.patel@example.com,Dev,Patel,pro,IN,2024-04-27T12:30:00Z,2025-01-12T08:45:00Z
+5,emma.schulz@example.com,Emma,Schulz,free,DE,2024-05-08T15:55:00Z,
+6,felipe.ramos@example.com,Felipe,Ramos,free,BR,2024-06-14T21:10:00Z,
+7,grace.kim@example.com,Grace,Kim,plus,US,2024-07-01T13:20:00Z,2024-09-30T16:00:00Z
+8,hiro.tanaka@example.com,Hiro,Tanaka,free,JP,2024-08-22T02:45:00Z,
+9,isla.brown@example.com,Isla,Brown,free,US,2024-10-05T19:35:00Z,
+10,jonas.berg@example.com,Jonas,Berg,pro,SE,2024-11-17T11:00:00Z,
+11,kemi.adeyemi@example.com,Kemi,Adeyemi,free,NG,2025-01-03T08:25:00Z,
+12,lucas.silva@example.com,Lucas,Silva,plus,BR,2025-02-14T17:50:00Z,
